@@ -1,0 +1,8 @@
+@use '../../../assets/theme/constants.scss' as *;
+.worningStyle {
+  color: $red !important;
+}
+.iconStyle {
+  width: 50px !important;
+  height: 50 px !important;
+}

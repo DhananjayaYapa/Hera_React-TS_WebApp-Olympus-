@@ -1,0 +1,65 @@
+@use '../../../assets/theme/constants.scss' as *;
+
+.dialogContent {
+  padding: 8px 24px !important;
+  // min-height: 130px !important;
+}
+
+.cardActionStyle {
+  padding: 8px 8px !important;
+}
+
+.dialogHeading {
+  font-weight: 100 !important;
+}
+
+.divider {
+  margin: 10px !important;
+}
+
+.infoCircle {
+  background: $primary;
+  color: white;
+  font-size: 17px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.date {
+  font-size: 12px;
+  color: grey;
+}
+
+.comment {
+  p {
+    margin: 5px 0px !important;
+  }
+
+  padding: 0px;
+  text-align: justify;
+  cursor: pointer;
+}
+
+.readMore {
+  color: $primary;
+  text-decoration: underline;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.extraContent {
+  color: black;
+  font-weight: 500;
+}
+
+.loading {
+  color: white !important;
+  margin-right: 10px;
+}
+
+.dataContent {
+  padding: 8px 24px 16px 24px !important;
+}

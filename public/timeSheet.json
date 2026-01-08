@@ -1,0 +1,1533 @@
+[
+    {
+        "clientId": 103,
+        "clientName": "rm-test-client-02",
+        "projectDetails": [
+            {
+                "projectId": 149,
+                "projectName": "rm-test-team-05",
+                "dayAllocation": [
+                    {
+                        "date": "2025-10-27",
+                        "dateType": 0,
+                        "leaveStatus": null,
+                        "taskList": [
+                            {
+                                "teamTaskId": 6743,
+                                "taskName": "Requirement analysis & clarifications",
+                                "workedHrs": 10,
+                                "comment": "working"
+                            },
+                            {
+                                "teamTaskId": 6742,
+                                "taskName": "Solution design",
+                                "workedHrs": null,
+                                "comment": "on ui design"
+                            },
+                            {
+                                "teamTaskId": 6741,
+                                "taskName": "Development",
+                                "workedHrs": 2,
+                                "comment": "discussion meeting n"
+                            },
+                            {
+                                "teamTaskId": 6740,
+                                "taskName": "Code review & peer review",
+                                "workedHrs": 3,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6739,
+                                "taskName": "Test case creation & execution",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6738,
+                                "taskName": "Bug fixing & retesting",
+                                "workedHrs": null,
+                                "comment": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat, laudantium atque. Tenetur fugiat alias ipsam voluptates. Labore, accusamus, quisquam nesciunt quia perspiciatis suscipit provident voluptatum nostrum asperiores corrupti autem est doloremque mollitia iure, eveniet aliquid explicabo quae doloribus voluptate et fuga earum ullam. Consectetur dolorem fugit, accusantium pariatur quo aliquid."
+                            },
+                            {
+                                "teamTaskId": 6737,
+                                "taskName": "Deployment activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6736,
+                                "taskName": "Documentation",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6735,
+                                "taskName": "Meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6734,
+                                "taskName": "Production support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6733,
+                                "taskName": "Company-wide meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6732,
+                                "taskName": "Corporate training & workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6731,
+                                "taskName": "HR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6730,
+                                "taskName": "Compliance & audit-related work",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6729,
+                                "taskName": "Internal reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6728,
+                                "taskName": "Company events & CSR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6727,
+                                "taskName": "IT & infrastructure support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6726,
+                                "taskName": "Customer requirement gathering workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6725,
+                                "taskName": "Demo to client",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6724,
+                                "taskName": "Status update calls & reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6723,
+                                "taskName": "Handling customer escalations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6722,
+                                "taskName": "Preparing customer proposals",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6721,
+                                "taskName": "UAT support & feedback discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6720,
+                                "taskName": "Change request discussions & estimations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6719,
+                                "taskName": "Daily stand-ups",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6718,
+                                "taskName": "Sprint planning & backlog grooming",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6717,
+                                "taskName": "Sprint review & retrospective",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6716,
+                                "taskName": "Team knowledge sharing sessions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6715,
+                                "taskName": "Pair programming / mentoring / coaching",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6714,
+                                "taskName": "Internal technical discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6713,
+                                "taskName": "People management (1:1s, appraisals, feedback)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6712,
+                                "taskName": "Process documentation & updates",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6711,
+                                "taskName": "Compliance activities (ISO, CMMI, security audits)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6710,
+                                "taskName": "Continuous improvement initiatives (Agile, DevOps, Lean)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6709,
+                                "taskName": "Internal audits / governance meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            }
+                        ]
+                    },
+                    {
+                        "date": "2025-10-28",
+                        "dateType": 0,
+                        "leaveStatus": null,
+                        "taskList": [
+                            {
+                                "teamTaskId": 6743,
+                                "taskName": "Requirement analysis & clarifications",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6742,
+                                "taskName": "Solution design",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6741,
+                                "taskName": "Development",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6740,
+                                "taskName": "Code review & peer review",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6739,
+                                "taskName": "Test case creation & execution",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6738,
+                                "taskName": "Bug fixing & retesting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6737,
+                                "taskName": "Deployment activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6736,
+                                "taskName": "Documentation",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6735,
+                                "taskName": "Meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6734,
+                                "taskName": "Production support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6733,
+                                "taskName": "Company-wide meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6732,
+                                "taskName": "Corporate training & workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6731,
+                                "taskName": "HR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6730,
+                                "taskName": "Compliance & audit-related work",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6729,
+                                "taskName": "Internal reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6728,
+                                "taskName": "Company events & CSR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6727,
+                                "taskName": "IT & infrastructure support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6726,
+                                "taskName": "Customer requirement gathering workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6725,
+                                "taskName": "Demo to client",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6724,
+                                "taskName": "Status update calls & reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6723,
+                                "taskName": "Handling customer escalations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6722,
+                                "taskName": "Preparing customer proposals",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6721,
+                                "taskName": "UAT support & feedback discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6720,
+                                "taskName": "Change request discussions & estimations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6719,
+                                "taskName": "Daily stand-ups",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6718,
+                                "taskName": "Sprint planning & backlog grooming",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6717,
+                                "taskName": "Sprint review & retrospective",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6716,
+                                "taskName": "Team knowledge sharing sessions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6715,
+                                "taskName": "Pair programming / mentoring / coaching",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6714,
+                                "taskName": "Internal technical discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6713,
+                                "taskName": "People management (1:1s, appraisals, feedback)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6712,
+                                "taskName": "Process documentation & updates",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6711,
+                                "taskName": "Compliance activities (ISO, CMMI, security audits)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6710,
+                                "taskName": "Continuous improvement initiatives (Agile, DevOps, Lean)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6709,
+                                "taskName": "Internal audits / governance meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            }
+                        ]
+                    },
+                    {
+                        "date": "2025-10-29",
+                        "dateType": 0,
+                        "leaveStatus": null,
+                        "taskList": [
+                            {
+                                "teamTaskId": 6743,
+                                "taskName": "Requirement analysis & clarifications",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6742,
+                                "taskName": "Solution design",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6741,
+                                "taskName": "Development",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6740,
+                                "taskName": "Code review & peer review",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6739,
+                                "taskName": "Test case creation & execution",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6738,
+                                "taskName": "Bug fixing & retesting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6737,
+                                "taskName": "Deployment activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6736,
+                                "taskName": "Documentation",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6735,
+                                "taskName": "Meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6734,
+                                "taskName": "Production support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6733,
+                                "taskName": "Company-wide meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6732,
+                                "taskName": "Corporate training & workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6731,
+                                "taskName": "HR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6730,
+                                "taskName": "Compliance & audit-related work",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6729,
+                                "taskName": "Internal reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6728,
+                                "taskName": "Company events & CSR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6727,
+                                "taskName": "IT & infrastructure support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6726,
+                                "taskName": "Customer requirement gathering workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6725,
+                                "taskName": "Demo to client",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6724,
+                                "taskName": "Status update calls & reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6723,
+                                "taskName": "Handling customer escalations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6722,
+                                "taskName": "Preparing customer proposals",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6721,
+                                "taskName": "UAT support & feedback discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6720,
+                                "taskName": "Change request discussions & estimations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6719,
+                                "taskName": "Daily stand-ups",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6718,
+                                "taskName": "Sprint planning & backlog grooming",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6717,
+                                "taskName": "Sprint review & retrospective",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6716,
+                                "taskName": "Team knowledge sharing sessions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6715,
+                                "taskName": "Pair programming / mentoring / coaching",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6714,
+                                "taskName": "Internal technical discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6713,
+                                "taskName": "People management (1:1s, appraisals, feedback)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6712,
+                                "taskName": "Process documentation & updates",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6711,
+                                "taskName": "Compliance activities (ISO, CMMI, security audits)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6710,
+                                "taskName": "Continuous improvement initiatives (Agile, DevOps, Lean)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6709,
+                                "taskName": "Internal audits / governance meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            }
+                        ]
+                    },
+                    {
+                        "date": "2025-10-30",
+                        "dateType": 0,
+                        "leaveStatus": null,
+                        "taskList": [
+                            {
+                                "teamTaskId": 6743,
+                                "taskName": "Requirement analysis & clarifications",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6742,
+                                "taskName": "Solution design",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6741,
+                                "taskName": "Development",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6740,
+                                "taskName": "Code review & peer review",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6739,
+                                "taskName": "Test case creation & execution",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6738,
+                                "taskName": "Bug fixing & retesting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6737,
+                                "taskName": "Deployment activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6736,
+                                "taskName": "Documentation",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6735,
+                                "taskName": "Meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6734,
+                                "taskName": "Production support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6733,
+                                "taskName": "Company-wide meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6732,
+                                "taskName": "Corporate training & workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6731,
+                                "taskName": "HR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6730,
+                                "taskName": "Compliance & audit-related work",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6729,
+                                "taskName": "Internal reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6728,
+                                "taskName": "Company events & CSR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6727,
+                                "taskName": "IT & infrastructure support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6726,
+                                "taskName": "Customer requirement gathering workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6725,
+                                "taskName": "Demo to client",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6724,
+                                "taskName": "Status update calls & reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6723,
+                                "taskName": "Handling customer escalations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6722,
+                                "taskName": "Preparing customer proposals",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6721,
+                                "taskName": "UAT support & feedback discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6720,
+                                "taskName": "Change request discussions & estimations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6719,
+                                "taskName": "Daily stand-ups",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6718,
+                                "taskName": "Sprint planning & backlog grooming",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6717,
+                                "taskName": "Sprint review & retrospective",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6716,
+                                "taskName": "Team knowledge sharing sessions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6715,
+                                "taskName": "Pair programming / mentoring / coaching",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6714,
+                                "taskName": "Internal technical discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6713,
+                                "taskName": "People management (1:1s, appraisals, feedback)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6712,
+                                "taskName": "Process documentation & updates",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6711,
+                                "taskName": "Compliance activities (ISO, CMMI, security audits)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6710,
+                                "taskName": "Continuous improvement initiatives (Agile, DevOps, Lean)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6709,
+                                "taskName": "Internal audits / governance meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            }
+                        ]
+                    },
+                    {
+                        "date": "2025-10-31",
+                        "dateType": 0,
+                        "leaveStatus": null,
+                        "taskList": [
+                            {
+                                "teamTaskId": 6743,
+                                "taskName": "Requirement analysis & clarifications",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6742,
+                                "taskName": "Solution design",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6741,
+                                "taskName": "Development",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6740,
+                                "taskName": "Code review & peer review",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6739,
+                                "taskName": "Test case creation & execution",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6738,
+                                "taskName": "Bug fixing & retesting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6737,
+                                "taskName": "Deployment activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6736,
+                                "taskName": "Documentation",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6735,
+                                "taskName": "Meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6734,
+                                "taskName": "Production support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6733,
+                                "taskName": "Company-wide meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6732,
+                                "taskName": "Corporate training & workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6731,
+                                "taskName": "HR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6730,
+                                "taskName": "Compliance & audit-related work",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6729,
+                                "taskName": "Internal reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6728,
+                                "taskName": "Company events & CSR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6727,
+                                "taskName": "IT & infrastructure support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6726,
+                                "taskName": "Customer requirement gathering workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6725,
+                                "taskName": "Demo to client",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6724,
+                                "taskName": "Status update calls & reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6723,
+                                "taskName": "Handling customer escalations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6722,
+                                "taskName": "Preparing customer proposals",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6721,
+                                "taskName": "UAT support & feedback discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6720,
+                                "taskName": "Change request discussions & estimations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6719,
+                                "taskName": "Daily stand-ups",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6718,
+                                "taskName": "Sprint planning & backlog grooming",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6717,
+                                "taskName": "Sprint review & retrospective",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6716,
+                                "taskName": "Team knowledge sharing sessions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6715,
+                                "taskName": "Pair programming / mentoring / coaching",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6714,
+                                "taskName": "Internal technical discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6713,
+                                "taskName": "People management (1:1s, appraisals, feedback)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6712,
+                                "taskName": "Process documentation & updates",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6711,
+                                "taskName": "Compliance activities (ISO, CMMI, security audits)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6710,
+                                "taskName": "Continuous improvement initiatives (Agile, DevOps, Lean)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6709,
+                                "taskName": "Internal audits / governance meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            }
+                        ]
+                    },
+                    {
+                        "date": "2025-11-01",
+                        "dateType": 1,
+                        "leaveStatus": null,
+                        "taskList": [
+                            {
+                                "teamTaskId": 6743,
+                                "taskName": "Requirement analysis & clarifications",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6742,
+                                "taskName": "Solution design",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6741,
+                                "taskName": "Development",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6740,
+                                "taskName": "Code review & peer review",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6739,
+                                "taskName": "Test case creation & execution",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6738,
+                                "taskName": "Bug fixing & retesting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6737,
+                                "taskName": "Deployment activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6736,
+                                "taskName": "Documentation",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6735,
+                                "taskName": "Meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6734,
+                                "taskName": "Production support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6733,
+                                "taskName": "Company-wide meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6732,
+                                "taskName": "Corporate training & workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6731,
+                                "taskName": "HR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6730,
+                                "taskName": "Compliance & audit-related work",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6729,
+                                "taskName": "Internal reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6728,
+                                "taskName": "Company events & CSR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6727,
+                                "taskName": "IT & infrastructure support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6726,
+                                "taskName": "Customer requirement gathering workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6725,
+                                "taskName": "Demo to client",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6724,
+                                "taskName": "Status update calls & reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6723,
+                                "taskName": "Handling customer escalations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6722,
+                                "taskName": "Preparing customer proposals",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6721,
+                                "taskName": "UAT support & feedback discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6720,
+                                "taskName": "Change request discussions & estimations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6719,
+                                "taskName": "Daily stand-ups",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6718,
+                                "taskName": "Sprint planning & backlog grooming",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6717,
+                                "taskName": "Sprint review & retrospective",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6716,
+                                "taskName": "Team knowledge sharing sessions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6715,
+                                "taskName": "Pair programming / mentoring / coaching",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6714,
+                                "taskName": "Internal technical discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6713,
+                                "taskName": "People management (1:1s, appraisals, feedback)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6712,
+                                "taskName": "Process documentation & updates",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6711,
+                                "taskName": "Compliance activities (ISO, CMMI, security audits)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6710,
+                                "taskName": "Continuous improvement initiatives (Agile, DevOps, Lean)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6709,
+                                "taskName": "Internal audits / governance meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            }
+                        ]
+                    },
+                    {
+                        "date": "2025-11-02",
+                        "dateType": 1,
+                        "leaveStatus": null,
+                        "taskList": [
+                            {
+                                "teamTaskId": 6743,
+                                "taskName": "Requirement analysis & clarifications",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6742,
+                                "taskName": "Solution design",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6741,
+                                "taskName": "Development",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6740,
+                                "taskName": "Code review & peer review",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6739,
+                                "taskName": "Test case creation & execution",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6738,
+                                "taskName": "Bug fixing & retesting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6737,
+                                "taskName": "Deployment activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6736,
+                                "taskName": "Documentation",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6735,
+                                "taskName": "Meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6734,
+                                "taskName": "Production support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6733,
+                                "taskName": "Company-wide meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6732,
+                                "taskName": "Corporate training & workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6731,
+                                "taskName": "HR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6730,
+                                "taskName": "Compliance & audit-related work",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6729,
+                                "taskName": "Internal reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6728,
+                                "taskName": "Company events & CSR activities",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6727,
+                                "taskName": "IT & infrastructure support",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6726,
+                                "taskName": "Customer requirement gathering workshops",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6725,
+                                "taskName": "Demo to client",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6724,
+                                "taskName": "Status update calls & reporting",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6723,
+                                "taskName": "Handling customer escalations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6722,
+                                "taskName": "Preparing customer proposals",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6721,
+                                "taskName": "UAT support & feedback discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6720,
+                                "taskName": "Change request discussions & estimations",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6719,
+                                "taskName": "Daily stand-ups",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6718,
+                                "taskName": "Sprint planning & backlog grooming",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6717,
+                                "taskName": "Sprint review & retrospective",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6716,
+                                "taskName": "Team knowledge sharing sessions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6715,
+                                "taskName": "Pair programming / mentoring / coaching",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6714,
+                                "taskName": "Internal technical discussions",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6713,
+                                "taskName": "People management (1:1s, appraisals, feedback)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6712,
+                                "taskName": "Process documentation & updates",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6711,
+                                "taskName": "Compliance activities (ISO, CMMI, security audits)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6710,
+                                "taskName": "Continuous improvement initiatives (Agile, DevOps, Lean)",
+                                "workedHrs": null,
+                                "comment": null
+                            },
+                            {
+                                "teamTaskId": 6709,
+                                "taskName": "Internal audits / governance meetings",
+                                "workedHrs": null,
+                                "comment": null
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
